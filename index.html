@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parshith Kumar S | UI/UX Designer & Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mouse-glow" id="mouse-glow"></div>
+
+    <div class="header-fixed">
+        <div class="logo">Parshith Kumar <span class="accent">S</span></div>
+        <div class="nav">
+            <div class="nav-indicator"></div>
+            <a href="#work" class="active">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <div class="sidebar-info">
+        <span>Available for work</span>
+    </div>
+
+    <div class="content-wrapper">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-intro">Hello, I'm</div>
+            <h1 class="title">Parshith Kumar <span class="accent">S</span></h1>
+            <p class="hero-line"><span class="accent">UI/UX Designer</span> and <span class="accent">Developer</span></p>
+            <p class="subtitle">I design and build user-focused digital experiences with clarity and simplicity.</p>
+            
+            <div class="hero-btns">
+                <a href="#work" class="cta-btn">View My Projects</a>
+                <a href="#contact" class="secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="section-label">
+                <span class="num">01</span>
+                <span class="label-text">Who I Am</span>
+            </div>
+            <h2 class="section-title"><span class="dim">About </span><span class="accent">Me</span></h2>
+            <div class="section-underline"></div>
+
+            <div class="about-body">
+                <p>
+                    I am an engineering student focused on <strong>UI/UX design</strong>
+                    and <strong>frontend development</strong>, building real-world digital
+                    products that prioritize usability and clear user experience while
+                    continuously improving my development skills in Java and data structures.
+                </p>
+
+                <div class="about-skills-grid">
+                    <div class="skill-card">
+                        <div class="icon">✏️</div>
+                        <div class="skill-title">UI/UX Design</div>
+                        <div class="skill-desc">Designing intuitive and meaningful experiences.</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="icon">&lt;/&gt;</div>
+                        <div class="skill-title">Development</div>
+                        <div class="skill-desc">Building clean, responsive and functional interfaces.</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="icon">🚀</div>
+                        <div class="skill-title">Growth</div>
+                        <div class="skill-desc">Always learning and improving every day.</div>
+                    </div>
+                </div>
+
+                <a href="#work" class="arrow-btn">View My Work <span class="arrow-icon">→</span></a>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="work">
+            <div class="section-label">
+                <span class="num">02</span>
+                <span class="label-text">Portfolio</span>
+            </div>
+            <h2 class="section-title"><span class="dim">Selected </span><span class="accent">Work</span></h2>
+            <div class="section-underline"></div>
+
+            <!-- Featured Project: AgriBridge -->
+            <div class="glass-card" style="display: flex; gap: 40px; align-items: center; margin-bottom: 40px; flex-wrap: wrap; padding: 40px;">
+                <div style="flex: 1 1 350px;">
+                    <div class="tag" style="margin-bottom: 15px;">Featured Case Study</div>
+                    <h3 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 25px; line-height: 1.1; font-weight: 900;">AgriBridge</h3>
+                    
+                    <div class="project-details" style="margin-top: 0; gap: 20px;">
+                        <div>
+                            <strong>Problem</strong>
+                            <p style="font-size: 0.95rem !important;">Farmers lack direct access to global exporters and rely on middlemen, resulting in lower earnings and restricted market reach.</p>
+                        </div>
+                        <div>
+                            <strong>What I did</strong>
+                            <p style="font-size: 0.95rem !important;">Designed and developed a platform that connects farmers directly with global exporters, enabling transparent and efficient trade.</p>
+                        </div>
+                        <div>
+                            <strong>Outcome</strong>
+                            <p style="font-size: 0.95rem !important;">Created a streamlined system that improves market access for farmers and helps them secure better pricing without intermediaries.</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 35px; display: flex; gap: 15px; flex-wrap: wrap;">
+                        <a href="https://agri-bridge.netlify.app" target="_blank" rel="noopener" class="cta-btn" style="padding: 14px 28px;">Open Live Site</a>
+                        <a href="https://github.com/shashank2859/AgriBridge.git" target="_blank" rel="noopener" class="secondary-btn" style="padding: 14px 28px;">View Case Study</a>
+                    </div>
+                </div>
+                
+                <div style="flex: 1.2 1 400px; height: 380px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: rgba(0,0,0,0.2);">
+                    <img src="agribridge-preview.png" alt="AgriBridge app preview" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block;">
+                </div>
+            </div>
+
+            <div class="project-grid" style="max-width: 1100px; margin: 0 auto;">
+
+                <!-- SkillSwap -->
+                <div class="glass-card project-card">
+                    <div class="project-overlay"><span>View Project</span></div>
+                    <div class="tag">Interface Design</div>
+                    <h3>SkillSwap</h3>
+                    <div class="project-details">
+                        <div>
+                            <strong>Problem</strong>
+                            <p>Users have valuable skills but no platform to exchange them directly without monetary transactions.</p>
+                        </div>
+                        <div>
+                            <strong>What I did</strong>
+                            <p>Designed the core user flow and an intuitive interface focused on matching users based on complementary skills.</p>
+                        </div>
+                        <div>
+                            <strong>Outcome</strong>
+                            <p>A clean prototype that facilitates direct peer-to-peer skill exchange through an easy matching process.</p>
+                        </div>
+                    </div>
+                    <div class="project-proof">
+                        <div class="project-screenshot">
+                            <img src="skillswap-preview.png" alt="SkillSwap app preview" loading="lazy">
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Parshith122005/SkillSwap.git" target="_blank" rel="noopener" class="proof-link">
+                                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                GitHub
+                            </a>
+                            <a href="https://skill-swap-phi-nine.vercel.app" target="_blank" rel="noopener" class="proof-link">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Super Mario -->
+                <div class="glass-card project-card">
+                    <div class="project-overlay"><span>View Project</span></div>
+                    <div class="tag">Game Development</div>
+                    <h3>Super Mario</h3>
+                    <div class="project-details">
+                        <div>
+                            <strong>Problem</strong>
+                            <p>Classic web-based platformers often lack the responsive physics and visual polish of modern titles.</p>
+                        </div>
+                        <div>
+                            <strong>What I did</strong>
+                            <p>Built a high-performance 2D platformer engine with pixel-perfect collision detection and smooth animations.</p>
+                        </div>
+                        <div>
+                            <strong>Outcome</strong>
+                            <p>A nostalgic yet modern gameplay experience that runs efficiently in the browser with rich visual feedback.</p>
+                        </div>
+                    </div>
+                    <div class="project-proof">
+                        <div class="project-screenshot">
+                            <img src="mario-preview.png" alt="Super Mario game preview" loading="lazy">
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Parshith122005/Super-mario.git" target="_blank" rel="noopener" class="proof-link">
+                                <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                GitHub
+                            </a>
+                            <a href="https://parshith122005.github.io/Super-mario/" target="_blank" rel="noopener" class="proof-link">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" style="padding-top: 60px; padding-bottom: 60px;">
+            <div class="section-label">
+                <span class="num">03</span>
+                <span class="label-text">Capabilities</span>
+            </div>
+            <h2 class="section-title"><span class="dim">My </span><span class="accent">Skills</span></h2>
+            <div class="section-underline"></div>
+            
+            <div class="glass-card" style="max-width: 600px; padding: 35px; margin-top: 15px;">
+                <div style="display: flex; flex-direction: column; gap: 24px;">
+                    <div>
+                        <strong style="color: #fff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; display: block; margin-bottom: 8px; opacity: 0.8;">Frontend & Core</strong>
+                        <p class="skills-text" style="font-size: 1.05rem; margin: 0;">
+                            <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>React</strong>
+                        </p>
+                    </div>
+                    <div>
+                        <strong style="color: #fff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; display: block; margin-bottom: 8px; opacity: 0.8;">Design & Tools</strong>
+                        <p class="skills-text" style="font-size: 1.05rem; margin: 0;">
+                            <strong>UI/UX Design</strong>, <strong>Figma</strong>, <strong>Git</strong>
+                        </p>
+                    </div>
+                    <div>
+                        <strong style="color: #fff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; display: block; margin-bottom: 8px; opacity: 0.8;">Currently Learning</strong>
+                        <p class="skills-text" style="font-size: 1.05rem; margin: 0;">
+                            <strong>Java</strong>, <strong>Data Structures</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="padding-top: 60px; padding-bottom: 60px;">
+            <div class="section-label">
+                <span class="num">04</span>
+                <span class="label-text">Get in Touch</span>
+            </div>
+            <h2 class="section-title"><span class="dim">Let's </span><span class="accent">Connect</span></h2>
+            <div class="section-underline"></div>
+            
+            <div class="glass-card" style="max-width: 600px; padding: 35px; margin-top: 15px;">
+                <div style="display: flex; flex-direction: column; gap: 24px;">
+                    <p style="font-size: 1.05rem; color: var(--text-dim); line-height: 1.6; margin: 0;">
+                        I am open to collaboration and building meaningful digital products.
+                    </p>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div>
+                            <strong style="color: #fff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; display: block; margin-bottom: 4px; opacity: 0.8;">Email</strong>
+                            <a href="mailto:parshithkumar489@gmail.com" class="proof-link" style="font-size: 1.1rem; text-transform: lowercase; letter-spacing: normal;">parshithkumar489@gmail.com</a>
+                        </div>
+                        <div>
+                            <strong style="color: #fff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; display: block; margin-bottom: 4px; opacity: 0.8;">Phone</strong>
+                            <a href="tel:+919486007793" class="proof-link" style="font-size: 1.1rem; text-transform: none; letter-spacing: normal;">+91 9486007793</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 Parshith Kumar S. Designed with Zero-Gravity.
+        </footer>
+    </div>
+
+    <!-- Scripts loaded via CDN instead of ES Modules to work on file:// -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Script linked externally -->
+    <script src="script.js"></script>
+</body>
+</html>
